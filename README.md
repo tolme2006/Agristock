@@ -1,6 +1,7 @@
 Members: Andrei Antonio G. Silpao, Nathaniel Torres, Mark Anthony Puno (BSIT 3B)
 
-Documents: [AGRISTOCK_Concept_Paper.docx](./AGRISTOCK_Concept_Paper.docx)
+Documents: [AgriStock_Concept_Paper_Scope_and_Limitations_Formatted (1).docx](./<AgriStock_Concept_Paper_Scope_and_Limitations_Formatted (1).docx>)
+
 
 # AgriStock
 
